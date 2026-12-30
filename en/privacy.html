@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="VoiceToTextAI privacy policy.">
+  <meta name="description" content="VoicePassage privacy policy.">
   <meta name="theme-color" content="#F8FAFC">
-  <title>Privacy Policy | VoiceToTextAI</title>
+  <title>Privacy Policy | VoicePassage</title>
   <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../assets/styles.css">
 </head>
@@ -13,7 +13,7 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <nav class="nav" aria-label="Main navigation">
-      <a class="brand" href="index.html"><img src="../assets/icon.svg" alt="" width="36" height="36">VoiceToTextAI</a>
+      <a class="brand" href="index.html"><img src="../assets/icon.svg" alt="" width="36" height="36">VoicePassage</a>
       <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="nav-links">Menu</button>
       <div class="nav-links" id="nav-links" data-nav-links>
         <a href="privacy.html" aria-current="page">Privacy</a>
@@ -29,7 +29,7 @@
 <header class="page-head"><div class="page-head-inner">
   <h1>Privacy Policy</h1>
   <p>What data the app processes, why, and for how long.</p>
-  <p class="meta">Last updated: December 24, 2026</p>
+  <p class="meta">Last updated: December 30, 2026</p>
 </div></header>
 <div class="legal-layout">
 <nav class="toc" aria-labelledby="contents">
@@ -52,7 +52,7 @@
   </ol>
 </nav>
 <article class="legal">
-<p>This policy explains how your personal data is processed when you use the VoiceToTextAI mobile app (the “App”). It is written with the EU/EEA General Data Protection Regulation (“GDPR”) in mind and is the English equivalent of our Turkish privacy policy, which also serves as the information notice under Turkish Personal Data Protection Law No. 6698 (“KVKK”).</p>
+<p>This policy explains how your personal data is processed when you use the VoicePassage mobile app (the “App”). It is written with the EU/EEA General Data Protection Regulation (“GDPR”) in mind and is the English equivalent of our Turkish privacy policy, which also serves as the information notice under Turkish Personal Data Protection Law No. 6698 (“KVKK”).</p>
 
 <div class="box">
   <p class="box-title">In short</p>
@@ -60,7 +60,8 @@
     <li>Your audio recordings are stored only on your device. Nothing is sent anywhere unless you tap “Transcribe” for a recording.</li>
     <li>When you transcribe, the audio is sent to OpenAI and the resulting text to Anthropic for processing — only with your explicit consent.</li>
     <li>Transcripts are stored in your account only if you tap “Save to Files”.</li>
-    <li>No ads, no third-party analytics, no tracking across apps. We do not sell your personal data.</li>
+    <li>The free plan is funded by ads from Google. They are not based on your interests, and we do not track you across apps. There are no ads on a paid plan.</li>
+    <li>We do not sell your personal data, and your recordings and transcripts are never used for advertising.</li>
     <li>You can delete all your data from inside the App in a single step.</li>
   </ul>
 </div>
@@ -76,21 +77,20 @@
 <p>In this policy, “we” and “us” refer to the controller.</p>
 
 <h2 id="data-we-process">2. What data we process</h2>
-<p>Your data is collected electronically through the App: some of it you enter yourself (e.g. your email address), some comes from Google or Apple when you sign in with them, and some is generated automatically while the App runs (e.g. crash reports). The purpose and legal basis for each kind of data are in <a href="#legal-bases">section 4</a>, and how long we keep it is in <a href="#retention">section 7</a>.</p>
+<p>Your data is collected electronically through the App: some comes from Google or Apple when you sign in with them, some you create yourself (e.g. the transcripts you save), and some is generated automatically while the App runs (e.g. crash reports). The purpose and legal basis for each kind of data are in <a href="#legal-bases">section 4</a>, and how long we keep it is in <a href="#retention">section 7</a>.</p>
 
 <h3 id="account">2.1 Account information</h3>
-<p>You can create an account in one of three ways:</p>
+<p>You sign in with an account you already have; we never see its password:</p>
 <ul>
-  <li><strong>Email and password:</strong> Authentication is handled by Firebase Authentication. Firebase stores your password only as an irreversible hash; we never see your password. Accounts created this way must verify their email address.</li>
   <li><strong>Sign in with Google:</strong> Google shares your account’s email address, name and, if you have one, a link to your profile photo with us.</li>
   <li><strong>Sign in with Apple:</strong> Apple shares only the name and email address you choose to share. If you use “Hide My Email”, we receive an Apple relay address instead of your real address.</li>
 </ul>
-<p>We keep a profile record for your account in Cloud Firestore: user ID (uid), email address, display name, profile photo URL (if it came from Google) and the date the account was created.</p>
+<p>Your account is kept in Firebase Authentication: user ID (uid), email address, display name, profile photo URL (if it came from Google), the sign-in method, and the dates of account creation and last sign-in.</p>
 
 <h3 id="recordings">2.2 Audio recordings</h3>
 <p>Microphone recordings and audio files you import from your device are stored <strong>only on your device</strong>, in the App’s private storage. A recording is not uploaded anywhere unless you tap “Transcribe” for it, and we have no access to it.</p>
 <p>The App uses your microphone only when you start a recording, and the file picker only gives the App the file you select. You can revoke microphone permission at any time in your device settings.</p>
-<p>If your device’s own backup feature (e.g. iCloud or Google backup) is turned on, the operating system may include App data in that backup. Such backups are held in your Apple or Google account; we have no access to them.</p>
+<p>If your iPhone’s own backup feature (iCloud) is turned on, the operating system may include App data in that backup. Such backups are held in your Apple account; we have no access to them.</p>
 
 <h3 id="transcripts">2.3 Transcription and transcripts</h3>
 <p>When you transcribe a recording, your audio and the text produced from it are processed as described in <a href="#transcription">section 3</a>. The resulting text (transcript) is first shown only on your screen.</p>
@@ -98,15 +98,30 @@
 <p>A copy of your transcripts may be cached on your device so they open faster.</p>
 
 <h3 id="usage-counters">2.4 Usage counters</h3>
-<p>To prevent abuse and apply fair-use limits, we keep counters linked to your account (in Cloud Firestore). They contain only numbers: seconds transcribed today, number of requests, character counts and rate-limit counters. They contain no recording or text content.</p>
+<p>To apply the limits of your plan and prevent abuse, we keep counters (in Cloud Firestore). They contain only numbers: minutes transcribed today and this month, number of requests, character counts, rate-limit counters and how many ads you have watched. They contain no recording or text content.</p>
 
-<h3 id="crash-reports">2.5 Crash reports</h3>
+<h3 id="ads">2.5 Ads in the free plan</h3>
+<p>On the free plan you watch short rewarded ads before a transcription. They are supplied by Google AdMob. When an ad is requested or shown, Google receives: your IP address (which gives an approximate location), an identifier that applies only to this App on your device, technical information about your device and the App, which ads were shown and watched, and technical performance data. So that our server knows whose ad was watched, your user ID (uid) is also passed to Google and comes back to us with the confirmation.</p>
+<ul>
+  <li>We request only <strong>non-personalised</strong> ads: they are chosen by things like the App and your approximate location, not by your interests or your past activity.</li>
+  <li>We do not ask for permission to track you, so the advertising identifier of your iPhone (IDFA) is not read.</li>
+  <li>Your recordings, your transcripts, your name and your email address are <strong>never</strong> given to the ad service.</li>
+  <li>In the European Economic Area, the United Kingdom and Switzerland, Google’s consent form is shown before the first ad. You can change your choice under <strong>Profile &gt; Privacy &gt; Ad preferences</strong>.</li>
+</ul>
+<p>For each ad you watch to the end, our server keeps the ad’s transaction number, your user ID, the ad placement and the time for 30 days, so that the same ad is not counted twice.</p>
+<p>On a paid plan no ads are requested. Google explains how it handles this data in its <a href="https://policies.google.com/technologies/partner-sites">information for apps that use its services</a> and its <a href="https://policies.google.com/privacy">privacy policy</a>.</p>
+
+<h3 id="subscriptions">2.6 Subscriptions</h3>
+<p>Payments are taken by the App Store or Google Play. We never receive your card or bank details. To open your plan and show your remaining minutes, we use RevenueCat, a service that manages subscriptions. RevenueCat receives your user ID (uid), your subscription transactions (product, price, dates, renewal and cancellation status, store) and technical information about your device and the App. Your name and email address are not sent to it.</p>
+<p>On our server we keep a plan record linked to your account: the plan, the product, the store, the start and end dates, and whether it will renew or a payment has failed.</p>
+
+<h3 id="crash-reports">2.7 Crash reports</h3>
 <p>When the App crashes or an unexpected error occurs, an error report is sent through Firebase Crashlytics (Google). The report contains: error details (stack trace), device model, operating system and app version, the names of the screens opened just before the error, and your account’s user ID (uid). Your email address, your name and the content of your recordings or transcripts are <strong>never</strong> sent. We use these reports only to find and fix bugs.</p>
 
-<h3 id="app-integrity">2.6 App integrity checks</h3>
-<p>We use Firebase App Check to verify that requests to our servers come from the genuine VoiceToTextAI app. App Check relies on Apple App Attest on iOS and Google Play Integrity on Android. This check only verifies that the app is genuine; no personal profile is built about you.</p>
+<h3 id="app-integrity">2.8 App integrity checks</h3>
+<p>We use Firebase App Check to verify that requests to our servers come from the genuine VoicePassage app. App Check relies on Apple App Attest on iOS and Google Play Integrity on Android. This check only verifies that the app is genuine; no personal profile is built about you.</p>
 
-<h3 id="device-only">2.7 Data kept only on your device</h3>
+<h3 id="device-only">2.9 Data kept only on your device</h3>
 <p>The following is never sent to a server and is stored only on your device: interface language, transcription language, notification preferences and your favourites. The App does not currently send you push notifications.</p>
 
 <h2 id="transcription">3. How transcription works, and your consent</h2>
@@ -120,12 +135,12 @@
 
 <h3 id="audio-processing">3.2 Processing your audio</h3>
 <ul>
-  <li><strong>Files up to 10 MB:</strong> The audio is sent over an encrypted connection to our server function on Google Cloud (region europe-west1, Belgium). The function forwards the audio to OpenAI’s Whisper speech-to-text model. The audio is not stored on our servers.</li>
-  <li><strong>Files larger than 10 MB (up to 250 MB):</strong> The audio is uploaded temporarily to Firebase Cloud Storage. Our server compresses it, splits it into pieces and sends the pieces to OpenAI one by one. The temporary file is deleted as soon as processing ends (whether it succeeded or failed). If a technical fault ever leaves a file behind, it is deleted when you delete your account or contact us. For this process, a temporary job record containing the job status and the resulting text is kept on the server; it is automatically deleted after 7 days.</li>
+  <li><strong>Short recordings (up to 10 MB and 30 minutes):</strong> The audio is sent over an encrypted connection to our server function on Google Cloud (region europe-west1, Belgium). The function forwards the audio to OpenAI’s speech-to-text model. The audio is not stored on our servers.</li>
+  <li><strong>Larger or longer recordings (up to 250 MB and 4 hours):</strong> The audio is uploaded temporarily to Firebase Cloud Storage. Our server compresses it, splits it into pieces and sends the pieces to OpenAI one by one. The temporary file is deleted as soon as processing ends (whether it succeeded or failed). If a technical fault ever leaves a file behind, it is deleted automatically within a day. For this process, a temporary job record containing the job status and the resulting text is kept on the server; it is automatically deleted after 7 days.</li>
 </ul>
 
 <h3 id="text-formatting">3.3 Formatting the text</h3>
-<p>The raw text returned by Whisper is sent, through our server function, to Anthropic’s Claude model solely to add punctuation and split it into paragraphs.</p>
+<p>The raw text returned by OpenAI is sent, through our server function, to Anthropic’s Claude model solely to add punctuation and split it into paragraphs.</p>
 
 <h3 id="ai-providers">3.4 OpenAI and Anthropic</h3>
 <p>OpenAI and Anthropic act as our processors (service providers) for these steps. Under their API terms they do not use this data to train their models; they may retain it for a limited time to monitor for abuse and misuse, in line with their own policies. Their servers may be located in the USA (see <a href="#international-transfers">section 6</a>).</p>
@@ -138,8 +153,8 @@
   </thead>
   <tbody>
     <tr>
-      <td>Account and profile information</td>
-      <td>Creating your account, letting you sign in, verifying your email address</td>
+      <td>Account information</td>
+      <td>Creating your account, letting you sign in</td>
       <td>Performance of a contract (Art. 6(1)(b))</td>
     </tr>
     <tr>
@@ -159,8 +174,18 @@
     </tr>
     <tr>
       <td>Usage counters</td>
-      <td>Preventing abuse and applying fair-use limits</td>
+      <td>Applying the limits of your plan and preventing abuse</td>
       <td>Legitimate interests (Art. 6(1)(f)); performance of a contract (Art. 6(1)(b))</td>
+    </tr>
+    <tr>
+      <td>Subscription information (RevenueCat, plan record)</td>
+      <td>Opening your plan, restoring purchases, showing your remaining minutes</td>
+      <td>Performance of a contract (Art. 6(1)(b))</td>
+    </tr>
+    <tr>
+      <td>Ad data in the free plan (Google AdMob), records of watched ads</td>
+      <td>Showing non-personalised ads that fund the free plan; counting watched ads; preventing ad fraud</td>
+      <td>Consent, given in Google’s form (Art. 6(1)(a)); for counting watched ads and preventing fraud, legitimate interests (Art. 6(1)(f))</td>
     </tr>
     <tr>
       <td>Crash reports</td>
@@ -185,10 +210,10 @@
   </tbody>
 </table>
 </div>
-<p>Our legitimate interests are keeping the service secure, available and free of bugs, and preventing abuse. Data that stays only on your device (your recordings and settings) never reaches us. We do not make decisions about you based solely on automated processing that produce legal or similarly significant effects. For users in Türkiye, the corresponding KVKK legal bases are set out in the <a href="../privacy.html#amaclar" hreflang="tr">Turkish version</a>.</p>
+<p>Our legitimate interests are keeping the service secure, available and free of bugs, funding the free plan, and preventing abuse. Data that stays only on your device (your recordings and settings) never reaches us. We do not make decisions about you based solely on automated processing that produce legal or similarly significant effects. For users in Türkiye, the corresponding KVKK legal bases are set out in the <a href="../privacy.html#amaclar" hreflang="tr">Turkish version</a>.</p>
 
 <h2 id="sharing">5. Who we share data with</h2>
-<p>To provide the service, we share data only with the service providers below. They process data on our behalf and under their own contracts and policies. We share your data only with providers that commit to protecting it to the same or an equal standard as described in this policy. When you sign in with Google or Apple, those companies also handle the sign-in under their own privacy policies.</p>
+<p>To provide the service, we share data only with the service providers below. They process data on our behalf and under their own contracts and policies; for ads, Google also decides itself how it uses the data, under its own privacy policy. We share your data only with providers that commit to protecting it to the same or an equal standard as described in this policy. When you sign in with Google or Apple, those companies also handle the sign-in under their own privacy policies.</p>
 <div class="table-wrap">
 <table>
   <thead>
@@ -198,7 +223,17 @@
     <tr>
       <td>Google (Firebase)</td>
       <td>Firebase Authentication, Cloud Firestore, Cloud Functions, Cloud Storage</td>
-      <td>Accounts and sign-in; storing transcripts, your consent record and usage counters; server processing; temporary upload of large files</td>
+      <td>Accounts and sign-in; storing transcripts, your consent record, your plan and usage counters; server processing; temporary upload of large files</td>
+    </tr>
+    <tr>
+      <td>Google (AdMob)</td>
+      <td>Rewarded ads, consent form</td>
+      <td>Non-personalised ads in the free plan</td>
+    </tr>
+    <tr>
+      <td>RevenueCat</td>
+      <td>Subscription management</td>
+      <td>Checking and restoring your subscription</td>
     </tr>
     <tr>
       <td>Google (Firebase)</td>
@@ -212,17 +247,17 @@
     </tr>
     <tr>
       <td>Google</td>
-      <td>Google Sign-In, Play Integrity</td>
-      <td>Sign in with Google (if you choose it); app integrity checks on Android</td>
+      <td>Google Sign-In, Play Integrity, Google Play</td>
+      <td>Sign in with Google (if you choose it); app integrity checks and subscription payments on Android</td>
     </tr>
     <tr>
       <td>Apple</td>
-      <td>Sign in with Apple, App Attest</td>
-      <td>Sign in with Apple (if you choose it); app integrity checks on iOS</td>
+      <td>Sign in with Apple, App Attest, App Store</td>
+      <td>Sign in with Apple (if you choose it); app integrity checks on iOS; subscription payments</td>
     </tr>
     <tr>
       <td>OpenAI</td>
-      <td>Whisper speech-to-text model (API)</td>
+      <td>Speech-to-text model (API)</td>
       <td>Converting audio to text (with your consent)</td>
     </tr>
     <tr>
@@ -233,26 +268,30 @@
   </tbody>
 </table>
 </div>
-<p>Apart from these, we may disclose your data only where required by law, to competent public authorities or courts. We do <strong>not sell</strong> your personal data and do not share it with anyone for advertising or marketing.</p>
+<p>Apart from these, we may disclose your data only where required by law, to competent public authorities or courts. We do <strong>not sell</strong> your personal data. For advertising, only Google receives data, and only what is described in <a href="#ads">2.5</a>.</p>
 <p>When you export a transcript as TXT or PDF and share it through your device’s share sheet, that sharing happens at your request; the app or person you share it with handles the data under their own terms.</p>
 
 <h2 id="international-transfers">6. International transfers</h2>
 <p>Because our service providers’ servers are located outside your country, your data is transferred internationally:</p>
 <ul>
   <li><strong>OpenAI and Anthropic:</strong> Audio and text sent during transcription are transferred to these providers, whose servers may be located in the USA. For users in the EU/EEA, these transfers rely on the providers’ Standard Contractual Clauses approved by the European Commission or other appropriate safeguards. For users in Türkiye, the transfer is based on the explicit consent you give before transcribing (KVKK Art. 9). Please be aware that the USA may not offer the same level of data protection as your country.</li>
-  <li><strong>Google (Firebase) and Apple:</strong> Account, transcript, usage counter, crash report and integrity check data may be processed in these companies’ data centres outside your country, including in the EU and the USA. Our server functions run in Belgium (europe-west1). These transfers rely on Standard Contractual Clauses or other appropriate safeguards.</li>
+  <li><strong>Google (AdMob) and RevenueCat:</strong> Ad data and subscription data may be processed in the USA and in other countries where these companies operate. These transfers rely on Standard Contractual Clauses or other appropriate safeguards.</li>
+  <li><strong>Google (Firebase) and Apple:</strong> Account, transcript, plan, usage counter, crash report and integrity check data may be processed in these companies’ data centres outside your country, including in the EU and the USA. Our server functions run in Belgium (europe-west1). These transfers rely on Standard Contractual Clauses or other appropriate safeguards.</li>
 </ul>
 
 <h2 id="retention">7. How long we keep data</h2>
 <ul>
-  <li><strong>Account and profile information:</strong> until you delete your account.</li>
+  <li><strong>Account information:</strong> until you delete your account.</li>
   <li><strong>Transcripts you save:</strong> until you delete them or delete your account.</li>
   <li><strong>Recordings, cache and settings on your device:</strong> until you delete them, delete your account or uninstall the App.</li>
-  <li><strong>Audio of files up to 10 MB:</strong> not stored on our servers.</li>
-  <li><strong>Temporary audio file for large files:</strong> deleted as soon as processing ends. If a technical fault leaves one behind, it is deleted when you delete your account or contact us.</li>
+  <li><strong>Audio of short recordings (up to 10 MB and 30 minutes):</strong> not stored on our servers.</li>
+  <li><strong>Temporary audio file for large files:</strong> deleted as soon as processing ends. If a technical fault leaves one behind, it is deleted automatically within a day.</li>
   <li><strong>Temporary job record for large files:</strong> automatically deleted after 7 days.</li>
   <li><strong>Record of your AI processing consent:</strong> until you delete your account.</li>
-  <li><strong>Usage counters:</strong> not deleted when you delete your account, to prevent quota abuse; after the account is deleted they are no longer associated with any email address or profile.</li>
+  <li><strong>Plan record and RevenueCat customer record:</strong> until you delete your account. The App Store and Google Play keep their own purchase records.</li>
+  <li><strong>Usage counters:</strong> not deleted when you delete your account, to prevent quota abuse; after the account is deleted they are no longer associated with any email address or name. Monthly minute counters are deleted automatically after about 13 months.</li>
+  <li><strong>Records of watched ads:</strong> automatically deleted after 30 days.</li>
+  <li><strong>Ad data at Google:</strong> for the period stated in Google’s own policies.</li>
   <li><strong>Crash reports:</strong> automatically deleted at the end of the retention period Google applies to Crashlytics.</li>
   <li><strong>OpenAI and Anthropic:</strong> for the limited period stated in their own policies for abuse monitoring.</li>
 </ul>
@@ -263,7 +302,8 @@
 <ul>
   <li>all transcripts you saved,</li>
   <li>job records on the server,</li>
-  <li>your profile record and the record of your AI processing consent,</li>
+  <li>the record of your AI processing consent,</li>
+  <li>your plan record and your customer record at RevenueCat,</li>
   <li>any temporary audio files that may remain on the server,</li>
   <li>all recordings and caches on your device,</li>
   <li>the App’s settings on your device,</li>
@@ -272,7 +312,9 @@
 <p>If you signed in with Apple, the authorization you gave the App through Apple is also revoked. For security, you may be asked to confirm your identity again before deletion (e.g. Apple confirmation or signing in again).</p>
 <p>Not covered by this step:</p>
 <ul>
-  <li><strong>Usage counters</strong> are not deleted (to prevent quota abuse). They contain only numbers and, after the account is deleted, are no longer associated with any email address or profile.</li>
+  <li><strong>Your subscription is not cancelled.</strong> Cancel it in your App Store or Google Play account, otherwise it keeps renewing.</li>
+  <li><strong>Usage counters</strong> are not deleted (to prevent quota abuse). They contain only numbers and, after the account is deleted, are no longer associated with any email address or name.</li>
+  <li><strong>Records of watched ads</strong> are deleted automatically after 30 days.</li>
   <li><strong>Crash reports</strong> are automatically deleted at the end of Crashlytics’ retention period.</li>
   <li>Data that OpenAI and Anthropic keep for a limited time for abuse monitoring is deleted under their policies.</li>
 </ul>
@@ -308,8 +350,8 @@
 
 <h2 id="what-we-dont-do">11. What we don’t do</h2>
 <ul>
-  <li>We do not show advertising.</li>
-  <li>We do not use third-party analytics tools.</li>
+  <li>We do not show ads based on your interests, and show none on a paid plan.</li>
+  <li>We do not add analytics tools that record how you use the App.</li>
   <li>We do not track you across other apps or websites.</li>
   <li>We do not sell your personal data.</li>
   <li>We do not use the content of your recordings or transcripts for advertising or profiling.</li>
@@ -319,7 +361,7 @@
 <p>The App is not directed to children under 13 (or under the age of digital consent in their country). If we learn that we have collected data from such a child, we will delete it. If you are aware of such a case, please contact us.</p>
 
 <h2 id="changes">13. Changes to this policy</h2>
-<p>We may update this policy from time to time. We will announce material changes in the App. The current version is always on this page; the date of the last update is shown at the top (last updated: December 24, 2026).</p>
+<p>We may update this policy from time to time. We will announce material changes in the App. The current version is always on this page; the date of the last update is shown at the top (last updated: December 30, 2026).</p>
 
 <h2 id="contact">14. Contact</h2>
 <p>For any questions about this policy or your personal data:</p>
@@ -333,7 +375,7 @@
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <p>© <span data-year>2026</span> TuraNovaLabs · VoiceToTextAI</p>
+      <p>© <span data-year>2026</span> TuraNovaLabs · VoicePassage</p>
       <nav class="footer-links" aria-label="Footer links">
         <a href="index.html">Home</a>
         <a href="privacy.html">Privacy</a>

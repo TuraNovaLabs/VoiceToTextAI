@@ -1,8 +1,8 @@
-# VoiceToTextAI
+# VoicePassage
 
-VoiceToTextAI uygulamasının web sitesi: tanıtım, gizlilik politikası, kullanım şartları, hesap silme ve destek sayfaları (Türkçe ve İngilizce).
+VoicePassage uygulamasının web sitesi: tanıtım, gizlilik politikası, kullanım şartları, hesap silme ve destek sayfaları (Türkçe ve İngilizce).
 
-Website for the VoiceToTextAI app: overview, privacy policy, terms of use, account deletion and support pages (Turkish and English).
+Website for the VoicePassage app: overview, privacy policy, terms of use, account deletion and support pages (Turkish and English).
 
 | | Türkçe | English |
 |---|---|---|
